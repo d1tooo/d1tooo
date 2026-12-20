@@ -1,16 +1,15 @@
-## Hi there 👋
+# Dito
 
-<!--
-**d1tooo/d1tooo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on AI AGENT.
 
-Here are some ideas to get you started:
+## Stack & Tools
+- Languages: PYTHON
+- Tools: GIT, GITHUB, VS-CODE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+-
+
+## Contact
+- GitHub: @d1tooo
+- Email: telurnism@gmail.com
+- Discord: telurnism
